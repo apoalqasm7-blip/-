@@ -14,6 +14,18 @@ Goal: professional, human-looking design, not AI-template output.
 | unslop-ui | heydamir/unslop (CC-BY-4.0) | Turns AI-looking UI into a designed interface |
 | pro-art-director | your own | Art direction, Arabic RTL typography, self-critique |
 
+## Motion videos
+| Skill | Source | Purpose |
+|---|---|---|
+| motionmaxxing | Tejashmakwana/motionmaxxing (Apache-2.0) | Pro motion-graphics films (promos, brand stings, kinetic type, social ads) timed from 53 measured pro pieces; captures a brand from its URL |
+| video-shotcraft | Vincentwei1021/video-shotcraft (Apache-2.0) | Cinematic product videos with Remotion: 124 shot recipes, full promo template, sound design |
+
+## Website motion (GSAP, official)
+| Skill | Source | Purpose |
+|---|---|---|
+| gsap-core, gsap-timeline, gsap-scrolltrigger, gsap-plugins, gsap-react, gsap-frameworks, gsap-performance, gsap-utils | greensock/gsap-skills (MIT) | Correct, smooth web animation and scroll effects |
+| auteur | agiwhitelist/auteur (MIT) | Builds award-level sites directed like a film (scroll storytelling); `allowed-tools` removed so it asks before running tools |
+
 ## Inspiration from real sites
 | Skill | Source | Purpose |
 |---|---|---|
