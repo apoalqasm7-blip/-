@@ -1,0 +1,24 @@
+موقع باشن فروت على Termux
+==========================
+
+1) فك الضغط عن الملف داخل Termux:
+   termux-setup-storage
+   cp /sdcard/Download/passion-fruit-termux.zip ~
+   cd ~ && unzip -o passion-fruit-termux.zip
+
+2) شغّل الموقع مع رابط مؤقت من Cloudflare:
+   cd ~/passion-fruit && bash start.sh
+
+   أول مرة رح ينزّل python و cloudflared لحاله.
+   بعد ثواني بيطلعلك سطر فيه "رابط الموقع: https://....trycloudflare.com"
+   افتحه من أي جوال أو ابعته لأي حدا.
+
+3) بدك تشوفه على جوالك بس بدون رابط؟
+   bash start.sh local
+   وافتح بالمتصفح: http://localhost:8080
+
+ملاحظات:
+- رابط trycloudflare مؤقت: بيتغير كل مرة بتشغّل، وبيوقف لما تسكّر Termux.
+- لتعديل الأسعار أو الأصناف: افتح site/menu.js (كل صنف وأسعاره: وسط، كبير، عملاق، 1 لتر).
+- ساعات الدوام لسا مش مكتوبة: عدّلها بملف site/index.html (ابحث عن "ساعات الدوام").
+- الطلبات بتوصل على واتساب 0795085550.

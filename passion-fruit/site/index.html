@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>باشن فروت | كوكتيلات وعصائر طبيعية في عمّان</title>
+<meta name="claude:search" content="موقع محل عصائر وكوكتيلات بالعربي، بمنيو كامل وأسعار بأربع أحجام وسلة طلب بتنبعت على واتساب. صور حقيقية للعصائر وسلطات الفواكه والوافل والكريب، بألوان العنابي والأخضر الغامق وأصفر المنجا. Juice bar website, Arabic RTL menu.">
+<meta name="description" content="باشن فروت: عصائر وكوكتيلات وسلطات فواكه ووافل وكريب، بنحضّرها قدامك بمكونات فاخرة. عمّان، بعد جسر المطار باتجاه الجنوب، بجانب حلويات الفاخر.">
+<meta name="theme-color" content="#862A32">
+<link rel="icon" href="img/logo.webp">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip" href="#menu">انتقل للمنيو</a>
+
+<header class="top" id="top">
+  <div class="wrap top__in">
+    <a href="#top" class="top__logo" aria-label="باشن فروت، الصفحة الرئيسية">
+      <img src="img/logo.webp" alt="باشن فروت" width="508" height="333">
+    </a>
+    <nav class="top__nav" aria-label="أقسام الموقع">
+      <a href="#menu">العصائر</a>
+      <a href="#treats">الحلويات والفواكه</a>
+      <a href="#visit">زورونا</a>
+    </nav>
+    <a class="btn btn--small btn--ghost top__call" href="tel:+962795085550">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+      اتصل
+    </a>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap hero__in">
+    <div class="hero__text">
+      <h1>طبيعي <bdi dir="ltr">100%</bdi> وأمام عينك</h1>
+      <p class="hero__lead">عصائر وكوكتيلات وسلطات فواكه ووافل وكريب، بنحضّرها قدامك بمكونات فاخرة وبأعلى معايير النظافة.</p>
+      <div class="hero__cta">
+        <a class="btn btn--primary" href="#menu">شوف المنيو</a>
+        <a class="btn btn--ghost" href="https://wa.me/962795085550" target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-1.8-1.8l.8-1-1-2z"/></svg>
+          اطلب على واتساب
+        </a>
+      </div>
+    </div>
+    <figure class="hero__art">
+      <div class="hero__leaf" aria-hidden="true"></div>
+      <img class="hero__photo" src="img/hero.webp" alt="سلطة فواكه ملوكية من باشن فروت، كيوي ومنجا مقطعة ورود مع فراولة ومكسرات" width="1200" height="1020" fetchpriority="high">
+      <img class="hero__badge" src="img/logo.webp" alt="" width="508" height="333">
+    </figure>
+  </div>
+  <ul class="wrap facts">
+    <li><strong>بنحضّر كل كاسة قدامك</strong><span>فواكه طازة، بتشوفها وهي تنعصر</span></li>
+    <li><strong>مواقف سيارات آمنة</strong><span>وقّف سيارتك وانزل براحتك</span></li>
+    <li><strong>الأسعار شاملة الضريبة</strong><span>اللي بتشوفه هو اللي بتدفعه</span></li>
+  </ul>
+</section>
+
+<section class="menu" id="menu" aria-labelledby="menu-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="menu-title">العصائر والكوكتيلات</h2>
+      <p>اختار الحجم مرة وحدة، وكل الأسعار بتتغير معه.</p>
+    </div>
+  </div>
+
+  <div class="bar" id="bar">
+    <div class="wrap">
+      <div class="sizes" role="radiogroup" aria-label="حجم الكاسة" id="sizes"></div>
+      <nav class="cats" aria-label="أنواع العصير" id="cats"></nav>
+    </div>
+  </div>
+
+  <div class="wrap" id="groups"></div>
+
+  <div class="wrap">
+    <p class="legend">
+      <span class="season">موسمي</span> صنف متوفر بموسم فاكهته.
+      قشطة أو بوظة مع عسل ومكسرات يضاف دينار.
+    </p>
+  </div>
+</section>
+
+<section class="treats" id="treats" aria-labelledby="treats-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="treats-title">حلويات وفواكه ملوكية</h2>
+      <p>وافل وكريب وبان كيك بالصوص اللي بتحبه، وفواكه مقطّعة ورود باليد.</p>
+    </div>
+    <div class="treats__grid" id="treats-grid"></div>
+  </div>
+</section>
+
+<section class="visit" id="visit" aria-labelledby="visit-title">
+  <div class="wrap visit__in">
+    <div>
+      <h2 id="visit-title">زورونا</h2>
+      <p class="visit__addr">عمّان، بعد جسر المطار باتجاه الجنوب، بعد البنك الإسلامي، بجانب حلويات الفاخر.</p>
+      <p class="visit__note">في مواقف سيارات آمنة قدام المحل.</p>
+      <p class="visit__hours" data-placeholder>[ساعات الدوام: ضيفها هون]</p>
+    </div>
+    <div class="visit__actions">
+      <a class="btn btn--light" href="https://www.google.com/maps/search/?api=1&amp;query=%D8%AD%D9%84%D9%88%D9%8A%D8%A7%D8%AA+%D8%A7%D9%84%D9%81%D8%A7%D8%AE%D8%B1+%D8%B7%D8%B1%D9%8A%D9%82+%D8%A7%D9%84%D9%85%D8%B7%D8%A7%D8%B1+%D8%B9%D9%85%D8%A7%D9%86" target="_blank" rel="noopener">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>
+        افتح الموقع على الخريطة
+      </a>
+      <a class="btn btn--outline-light" href="tel:+962795085550">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+        <span dir="ltr">079 508 55 50</span>
+      </a>
+      <p class="visit__fb">على فيسبوك: <span dir="ltr">PassionFruit</span></p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <img src="img/logo.webp" alt="باشن فروت" width="508" height="333" loading="lazy">
+    <p>باشن فروت، شركة أردنية بصناعة العصائر والكوكتيلات وسلطات الفواكه والوافل والكريب.</p>
+  </div>
+</footer>
+
+<!-- السلة -->
+<a class="wa-fab" id="wa-fab" href="https://wa.me/962795085550" target="_blank" rel="noopener" aria-label="راسلنا على واتساب">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-1.8-1.8l.8-1-1-2z"/></svg>
+</a>
+
+<button class="cartbar" id="cartbar" type="button" hidden aria-haspopup="dialog" aria-controls="sheet">
+  <span class="cartbar__count" id="cart-count">0</span>
+  <span class="cartbar__label">طلبك</span>
+  <span class="cartbar__total" id="cart-total">0.00 د.أ</span>
+  <span class="cartbar__go">راجع وأرسل</span>
+</button>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" hidden>
+  <div class="sheet__scrim" data-close></div>
+  <div class="sheet__panel">
+    <div class="sheet__head">
+      <h2 id="sheet-title">طلبك</h2>
+      <button type="button" class="iconbtn" data-close aria-label="سكّر">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <ul class="sheet__list" id="sheet-list"></ul>
+    <div class="sheet__form">
+      <label>الاسم <span class="opt">(اختياري)</span>
+        <input type="text" id="o-name" autocomplete="name">
+      </label>
+      <label>ملاحظات <span class="opt">(اختياري)</span>
+        <input type="text" id="o-note" placeholder="مثلاً: بدون سكر، أو بستلم بعد ربع ساعة">
+      </label>
+    </div>
+    <div class="sheet__foot">
+      <p class="sheet__sum">المجموع <strong id="sheet-total">0.00 د.أ</strong></p>
+      <a class="btn btn--primary btn--block" id="send" href="#" target="_blank" rel="noopener">أرسل الطلب على واتساب</a>
+      <p class="sheet__hint">رح ينفتح واتساب والطلب مكتوب جاهز، بس اضغط إرسال.</p>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="menu.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
