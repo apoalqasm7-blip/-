@@ -4,6 +4,7 @@ Downloaded from GitHub; they load automatically when Claude works in this repo.
 
 | Skill | Source | Purpose |
 |---|---|---|
+| pro-art-director | your own | Art direction, anti-AI-slop rules, Arabic RTL typography, self-critique |
 | design-taste-frontend (Taste Skill) | Leonxlnx/taste-skill (MIT) | Art direction, reference images and a browser check before calling a page done |
 | taste-copywriting | Leonxlnx/taste-skill (MIT) | Plain, human copy for pages |
 | impeccable | pbakaus/impeccable (Apache-2.0) | Design, critique, audit, polish and animate UI (commands like polish / bolder / critique) |
