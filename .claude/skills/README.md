@@ -4,6 +4,10 @@ Downloaded from GitHub; they load automatically when Claude works in this repo.
 
 | Skill | Source | Purpose |
 |---|---|---|
+| impeccable | pbakaus/impeccable (Apache-2.0) | Design, critique, audit, polish and animate UI (commands like polish / bolder / critique) |
+| ui-ux-pro-max | nextlevelbuilder/ui-ux-pro-max-skill (MIT) | Searchable library: styles, palettes, font pairings, UX rules, RTL support |
+| unslop-ui | heydamir/unslop (CC-BY-4.0) | Turns AI-looking UI into a designed interface |
+| web-design-guidelines | vercel-labs/agent-skills (MIT) | Reviews UI code against Vercel's Web Interface Guidelines |
 | frontend-design | anthropics/skills | Distinctive UI that doesn't read as AI-generated |
 | canvas-design | anthropics/skills | Posters / static visual art (PNG, PDF) |
 | theme-factory | anthropics/skills | 10 ready color+font themes |
