@@ -1,0 +1,23 @@
+تحديث تصميم باشن فروت
+=====================
+الملفات المتغيرة بس:
+  templates/store_base.html  (واجهة المتجر كاملة)
+  templates/admin.html       (ألوان وخط لوحة الإدارة فقط، الوظائف نفسها)
+
+التركيب على Termux:
+  1) وقف المتجر:   bash ~/PassionFruit/stop.sh
+  2) خذ نسخة احتياط:
+     cp ~/PassionFruit/templates/store_base.html ~/PassionFruit/templates/store_base.OLD.html
+     cp ~/PassionFruit/templates/admin.html ~/PassionFruit/templates/admin.OLD.html
+  3) فك الضغط فوق المجلد:
+     cd ~ && unzip -o ~/storage/downloads/passionfruit-redesign.zip
+  4) شغّل:  bash ~/PassionFruit/start.sh
+
+للرجوع للقديم: انسخ ملفات .OLD.html مكان الجديدة.
+
+ملاحظات:
+- ما في أي تغيير على app.py ولا قاعدة البيانات. كل الأصناف والأسعار والأحجام بتنعدل من /admin متل قبل.
+- حجم الكاسة اللي بيختاره الزبون بيغيّر أسعار كل العصائر مرة وحدة.
+- الأقسام اللي فيها «عملاق» أو «1 لتر» بتطلع بقسم العصائر، والباقي (سلطات، وافل، كريب، بان كيك، آيس كريم) بقسم الحلويات.
+- أول 3 أصناف بـ hero بتطلع بالواجهة الملوّنة (لونها من إعدادات hero نفسها).
+- غيّر كلمة سر الأدمن من ملف .env إذا لسا admin123.
